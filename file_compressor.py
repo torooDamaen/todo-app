@@ -6,7 +6,7 @@ label1 = tor.Text("upload file")
 input_1 = tor.InputText()
 button_1 = tor.FileBrowse()
 
-label2 = tor.Text()
+label2 = tor.Text("folder path")
 input_2 = tor.InputText()
 button_2 = tor.FolderBrowse()
 
